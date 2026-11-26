@@ -3,10 +3,10 @@
 Pesquisa de compra de kits de robô/assistente com IA que conversa com pessoas (StackChan, placas ESP32-S3 com tela,
 PiCar-X, Hiwonder). Guia em `guia/` (PT/EN/ES), dados em `dados/produtos.json`, fonte única em `FATOS.md`.
 
-- Autor dos commits: `inematds <inematds@gmail.com>`. Publicar = commit + push.
+- Autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>`. Publicar = commit + push.
 - Todo número novo entra primeiro no `FATOS.md` (valor + fonte + data); guia e vídeo saem dele.
 - Nada foi comprado nem testado: nêo escrever "testei" até haver teste real.
-- Canal do vídeo: lives6 (INEMA Robot). Telegram: INEMA.ROBOT.
+- Canal do vídeo: lives6 (ARCKHÉ Robot). Telegram: ARCKHÉ.ROBOT.
 
 ## Self-learning
 

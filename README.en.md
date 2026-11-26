@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Your conversational robot](guia/assets/banner-en.jpg)](https://inematds.github.io/robo-que-conversa/guia/en/)
+[![Your conversational robot](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
 
 ## What it is
 
@@ -10,7 +10,7 @@ This guide is a **buying guide** for anyone who wants a robot that talks with pe
 
 ## 📖 Guide
 
-Complete guide (groups, tables, prices, and which one to buy): **https://inematds.github.io/robo-que-conversa/guia/en/**
+Complete guide (groups, tables, prices, and which one to buy): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
 
 🎬 Video: https://www.youtube.com/watch?v=hGNsx_B-JKA · Short: https://youtube.com/shorts/gg5jEXzIjes
 
@@ -25,7 +25,7 @@ Complete guide (groups, tables, prices, and which one to buy): **https://inematd
 | [guia/](guia/) | The page (PT, `en/`, `es/`) |
 
 ```bash
-git clone https://github.com/inematds/robo-que-conversa.git
+git clone https://github.com/linnoff88-dev/robo-que-conversa.git
 cd robo-que-conversa
 python3 escolher.py --rodas --camera --ate 200   # PiCar-X e miniAuto Pro
 python3 -m unittest test_escolher                # Ran 8 tests ... OK
@@ -40,11 +40,11 @@ python3 -m unittest test_escolher                # Ran 8 tests ... OK
 | 3 | Update the kit data | `dados/produtos.json` | 🧠 |
 | 4 | Test the filter | `python3 -m unittest test_escolher` | ⚙️ |
 | 5 | Cover and banners (Codex) | `gerar-capa.cjs` and `gerar-banner.sh` (skill projetos-landing-guia) | ⚙️ |
-| 6 | PT guide and EN/ES translations | `guia/index.html`, `guia/en/`, `guia/es/` | 🧠 + ⚙️ `inema-traduz` |
+| 6 | PT guide and EN/ES translations | `guia/index.html`, `guia/en/`, `guia/es/` | 🧠 + ⚙️ `ARCKHÉ-traduz` |
 | 7 | Independent reviewer | New agent via the `revisor-independente.md` runbook | 🤖 |
 | 8 | Publish | `git push` (GitHub Pages via Actions) | ⚙️ |
 | 9 | 16:9 and 9:16 explainer videos on lives6 | `~/projetos/explicavideos/textos/robo-que-conversa/roda.sh` | 🤖 `claude -p` |
-| 10 | Video on the guide, portal, and INEMA.ROBOT Telegram | `continua` watchdog (phase 2) | 🤖 |
+| 10 | Video on the guide, portal, and ARCKHÉ.ROBOT Telegram | `continua` watchdog (phase 2) | 🤖 |
 
 ---
-INEMA.CLUB · https://inema.club
+ARCKHÉ AI · https://ARCKHÉ AI

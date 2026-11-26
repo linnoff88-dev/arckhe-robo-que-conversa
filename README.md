@@ -8,7 +8,7 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![Seu robêÂ´ que conversa](guia/assets/banner.jpg)](https://inematds.github.io/robo-que-conversa/guia/)
+[![Seu robêÂ´ que conversa](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 ## O que êÂ©
 
@@ -16,7 +16,7 @@ Este guia êÂ© uma **pesquisa de compra** para quem quer um robêÂ´ que 
 
 ## ê°Å¸ââ Guia
 
-Guia completo (grupos, tabelas, preêÂ§os e qual comprar): **https://inematds.github.io/robo-que-conversa/guia/**
+Guia completo (grupos, tabelas, preêÂ§os e qual comprar): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ê°Å¸Å½Â¬ VêÂ­deo: https://www.youtube.com/watch?v=hGNsx_B-JKA êÂ· Short: https://youtube.com/shorts/gg5jEXzIjes
 
@@ -31,7 +31,7 @@ Guia completo (grupos, tabelas, preêÂ§os e qual comprar): **https://inematd
 | [guia/](guia/) | A pêÂ¡gina (PT, `en/`, `es/`) |
 
 ```bash
-git clone https://github.com/inematds/robo-que-conversa.git
+git clone https://github.com/linnoff88-dev/robo-que-conversa.git
 cd robo-que-conversa
 python3 escolher.py --rodas --camera --ate 200   # PiCar-X e miniAuto Pro
 python3 -m unittest test_escolher                # Ran 8 tests ... OK
@@ -46,14 +46,14 @@ python3 -m unittest test_escolher                # Ran 8 tests ... OK
 | 3 | Atualizar os dados dos kits | `dados/produtos.json` | ê°Å¸Â§Â  |
 | 4 | Testar o filtro | `python3 -m unittest test_escolher` | ê¢Å¡â¢ê¯Â¸Â |
 | 5 | Capa e banners (Codex) | `gerar-capa.cjs` e `gerar-banner.sh` (skill projetos-landing-guia) | ê¢Å¡â¢ê¯Â¸Â |
-| 6 | Guia PT e traduêÂ§êÂµes EN/ES | `guia/index.html`, `guia/en/`, `guia/es/` | ê°Å¸Â§Â  + ê¢Å¡â¢ê¯Â¸Â `inema-traduz` |
+| 6 | Guia PT e traduêÂ§êÂµes EN/ES | `guia/index.html`, `guia/en/`, `guia/es/` | ê°Å¸Â§Â  + ê¢Å¡â¢ê¯Â¸Â `ARCKHÉ-traduz` |
 | 7 | Revisor independente | Agent novo pelo runbook `revisor-independente.md` | ê°Å¸Â¤â |
 | 8 | Publicar | `git push` (GitHub Pages pelo Actions) | ê¢Å¡â¢ê¯Â¸Â |
 | 9 | VêÂ­deo explicativo 16:9 e 9:16 no lives6 | `~/projetos/explicavideos/textos/robo-que-conversa/roda.sh` | ê°Å¸Â¤â `claude -p` |
-| 10 | VêÂ­deo no guia, portal e Telegram INEMA.ROBOT | vigia `continua` (fase 2) | ê°Å¸Â¤â |
+| 10 | VêÂ­deo no guia, portal e Telegram ARCKHÉ.ROBOT | vigia `continua` (fase 2) | ê°Å¸Â¤â |
 
 ---
-INEMA.CLUB êÂ· https://inema.club
+ARCKHÉ AI êÂ· https://ARCKHÉ AI
 
 ---
 
