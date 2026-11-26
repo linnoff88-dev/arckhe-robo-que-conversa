@@ -11,7 +11,7 @@ def ids(lista):
 
 class TestEscolher(unittest.TestCase):
     def test_body_sozinho_nunca_aparece(self):
-        # o corpo do StackChan não fala sozinho
+        # o corpo do StackChan nêo fala sozinho
         self.assertNotIn("stackchan-body", ids(escolher.filtrar(P)))
 
     def test_rodas_e_camera(self):

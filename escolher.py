@@ -6,7 +6,7 @@ Uso:
   python3 escolher.py --rodas --camera --ate 200
   python3 escolher.py --tabela              # mostra todos
 
-Lê dados/produtos.json (pesquisa de 14/11/2026, nada testado). Só biblioteca padrão.
+Lê dados/produtos.json (pesquisa de 14/11/2026, nada testado). Só biblioteca padrêo.
 """
 import argparse
 import json
@@ -42,7 +42,7 @@ def filtrar(produtos, rodas=False, camera=False, mexe=False, pronto=False, ate=N
 
 
 def sim(v):
-    return "sim" if v else "não"
+    return "sim" if v else "nêo"
 
 
 def mostrar(lista):
