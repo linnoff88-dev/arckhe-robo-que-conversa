@@ -1,26 +1,27 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Robô que conversa — qual kit comprar para ter um robô com IA que fala com as pessoas</title>
 <meta name="description" content="Você quer um robô que conversa com as pessoas usando IA como a DeepSeek. Compare 9 kits em 3 grupos (robô de mesa, placas com tela e robôs com rodas, câmera, microfone e voz), com preços em dólar e tabelas.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-robo-que-conversa/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-robo-que-conversa/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-robo-que-conversa/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     --ok:#4ade80; --no:#f87171;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     --ok:#15803d; --no:#b91c1c;
     color-scheme:light;
   }
@@ -53,7 +54,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1320px){nav .links a.sec.opt{display:none}}
   @media(max-width:860px){nav .links a.sec{display:none}}
@@ -87,7 +88,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
@@ -97,7 +98,7 @@
   .grupo:first-of-type{margin-top:0}
   .grupo .gh{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
   .grupo .gh h3{font-size:1.4rem}
-  .grupo .gh .tag{font-family:Sora;font-weight:800;color:#1a1206;background:var(--amb);border-radius:8px;padding:.1em .55em;font-size:.95rem}
+  .grupo .gh .tag{font-family:Sora;font-weight:800;color:#0a0a14;background:var(--amb);border-radius:8px;padding:.1em .55em;font-size:.95rem}
   .grupo>p{color:var(--mut);margin:.2em 0 18px;max-width:70ch}
   .prod{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
   .prod .ph{background:#fff;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;overflow:hidden}
@@ -128,7 +129,7 @@
   .bar{display:grid;grid-template-columns:minmax(120px,230px) 1fr 70px;gap:12px;align-items:center;font-size:.88rem}
   .bar .t{height:16px;border-radius:6px;background:var(--bg2);overflow:hidden}
   .bar .t i{display:block;height:100%;background:linear-gradient(90deg,var(--amb),var(--amb2));border-radius:6px}
-  .bar .t i.rodas{background:linear-gradient(90deg,#38bdf8,#7dd3fc)}
+  .bar .t i.rodas{background:linear-gradient(90deg,#697B93,#7dd3fc)}
   .bar .v{font-family:Sora;font-weight:700;text-align:right}
   @media(max-width:560px){.bar{grid-template-columns:1fr 64px}.bar .t{grid-column:1/3;grid-row:2}}
   .leg{display:flex;gap:16px;flex-wrap:wrap;font-size:.82rem;color:var(--mut);margin:0 0 14px}
@@ -161,7 +162,7 @@
     <a class="sec" href="#tecnico">Kit (técnico)</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/robo-que-conversa" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-robo-que-conversa" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -177,14 +178,14 @@
         <a class="btn ghost" href="#comparar">Ver as tabelas</a>
       </div>
     </div>
-    <figure><img src="assets/banner.jpg" alt="Seu robô que conversa: câmera, microfone, voz, rodas e IA tipo DeepSeek, qual kit comprar"><figcaption style="padding:8px 12px;font-size:.78rem;color:var(--mut);background:var(--card)">Ilustraçêo. As fotos reais dos kits estêo em "Os kits".</figcaption></figure>
+    <figure><img src="../capa/capa.png" alt="Seu robô que conversa: câmera, microfone, voz, rodas e IA tipo DeepSeek, qual kit comprar"><figcaption style="padding:8px 12px;font-size:.78rem;color:var(--mut);background:var(--card)">Ilustraçêo. As fotos reais dos kits estêo em "Os kits".</figcaption></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
   <p>Este guia é uma <strong>pesquisa de compra</strong> para quem quer um robô que conversa com as pessoas usando inteligência artificial (IA). Ele compara 9 kits em três grupos: robôs de mesa que mexem a cabeça, placas com tela para montar um assistente de voz, e robôs com rodas, câmera, microfone e alto-falante. Para cada um você vê o preço em dólar, o que vem na caixa, se funciona sozinho e qual IA ele usa. Os dados sêo de 14/11/2026: <strong>nada foi comprado nem testado ainda</strong>, e os preços mudam. É só ler; quem quiser tem um pequeno programa que filtra os kits pelo que você precisa.</p>
-  <figure style="margin:26px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Três grupos de kits com IA que ouvem, falam e veem: robô de mesa, placas com tela, robôs com rodas, câmera e sensores, voz com DeepSeek, qual comprar" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:26px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="Três grupos de kits com IA que ouvem, falam e veem: robô de mesa, placas com tela, robôs com rodas, câmera e sensores, voz com DeepSeek, qual comprar" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
 
 <section id="video"><div class="wrap">
@@ -412,7 +413,7 @@
   </table></div>
 
   <h3 style="font-size:1.2rem;margin:10px 0 6px">3. Preço aproximado em dólar</h3>
-  <div class="leg"><span><i style="background:var(--amb)"></i>parado (grupos A e B)</span><span><i style="background:#38bdf8"></i>com rodas (grupo C)</span></div>
+  <div class="leg"><span><i style="background:var(--amb)"></i>parado (grupos A e B)</span><span><i style="background:#697B93"></i>com rodas (grupo C)</span></div>
   <div class="bars">
     <div class="bar"><span>Placa 1,54"</span><div class="t"><i style="width:4.1%"></i></div><span class="v">19</span></div>
     <div class="bar"><span>Waveshare AMOLED 2,16"</span><div class="t"><i style="width:8.7%"></i></div><span class="v">40</span></div>
@@ -445,7 +446,7 @@
   <h2>Antes de comprar</h2>
   <div class="grid g2" style="margin-top:18px">
     <div class="card"><h3>🌏 Servidor na China</h3><p>Os kits com XiaoZhi (StackChan e placas "DeepSeek") usam por padrêo um servidor público chinês: a sua voz passa por lá. Um fabricante avisa que o reconhecimento pela câmera desse servidor nêo funciona fora da China. Para ter controle, monte um servidor próprio ou prefira o grupo C com Raspberry Pi.</p></div>
-    <div class="card"><h3>👧 Perto de criança</h3><p>Robô com câmera e microfone dentro de casa merece cuidado. Veja o guia irmêo <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">Robô de IA para criança</a>, com checklist antes de comprar.</p></div>
+    <div class="card"><h3>👧 Perto de criança</h3><p>Robô com câmera e microfone dentro de casa merece cuidado. Veja o guia irmêo <a href="https://linnoff88-dev.github.io/arckhe-robo-que-conversa/guia/" target="_blank" rel="noopener">Robô de IA para criança</a>, com checklist antes de comprar.</p></div>
     <div class="card"><h3>🏷️ Versêo certa no anúncio</h3><p>Muitos anúncios têm várias versões com o mesmo título. Confira se a que você escolheu traz câmera, microfone e alto-falante (no miniAuto, a Starter nêo traz; na PiCar-X, procure "AI").</p></div>
     <div class="card"><h3>💸 Preço final no Brasil</h3><p>Os valores aqui nêo têm frete nem imposto de importaçêo. Baterias 18650 às vezes nêo vêm por aviêo: compre aqui.</p></div>
   </div>
@@ -477,8 +478,8 @@
 
   <div class="step"><div class="b">1</div><div>
     <h3>Baixar o kit</h3>
-    <p>Copia o repositório para o seu computador com o Git. Sem Git: na página do <a href="https://github.com/linnoff88-dev/robo-que-conversa" target="_blank" rel="noopener">repositório</a>, botêo verde <b>Code → Download ZIP</b>, descompacte e abra o terminal dentro da pasta.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/robo-que-conversa.git</span>
+    <p>Copia o repositório para o seu computador com o Git. Sem Git: na página do <a href="https://github.com/linnoff88-dev/arckhe-robo-que-conversa" target="_blank" rel="noopener">repositório</a>, botêo verde <b>Code → Download ZIP</b>, descompacte e abra o terminal dentro da pasta.</p>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-robo-que-conversa.git</span>
 <span class="k">cd</span> robo-que-conversa</pre>
   </div></div>
 
@@ -527,7 +528,7 @@ WAKE_WORD = [<span class="s">"oi robô"</span>]        <span class="c"># palavra
   <div class="wrap">
     <div class="pill">ESP32-S3</div><div class="pill">Raspberry Pi</div><div class="pill">DeepSeek</div><div class="pill">XiaoZhi</div>
     <p style="margin-top:18px">robo-que-conversa · pesquisa de 14/11/2026 ·
-      <a href="https://github.com/linnoff88-dev/robo-que-conversa">linnoff88-dev/robo-que-conversa</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-robo-que-conversa">linnoff88-dev/robo-que-conversa</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

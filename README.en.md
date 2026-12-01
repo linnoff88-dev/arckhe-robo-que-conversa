@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Your conversational robot](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Your conversational robot](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-robo-que-conversa/guia/en/)
 
 ## What it is
 
@@ -10,7 +10,7 @@ This guide is a **buying guide** for anyone who wants a robot that talks with pe
 
 ## 📖 Guide
 
-Complete guide (groups, tables, prices, and which one to buy): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (groups, tables, prices, and which one to buy): **https://linnoff88-dev.github.io/arckhe-robo-que-conversa/guia/en/**
 
 🎬 Video: https://www.youtube.com/watch?v=hGNsx_B-JKA · Short: https://youtube.com/shorts/gg5jEXzIjes
 
@@ -25,7 +25,7 @@ Complete guide (groups, tables, prices, and which one to buy): **https://linnoff
 | [guia/](guia/) | The page (PT, `en/`, `es/`) |
 
 ```bash
-git clone https://github.com/linnoff88-dev/robo-que-conversa.git
+git clone https://github.com/linnoff88-dev/arckhe-robo-que-conversa.git
 cd robo-que-conversa
 python3 escolher.py --rodas --camera --ate 200   # PiCar-X e miniAuto Pro
 python3 -m unittest test_escolher                # Ran 8 tests ... OK
