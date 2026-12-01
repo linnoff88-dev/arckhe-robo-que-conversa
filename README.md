@@ -1,8 +1,8 @@
 ï»¿# robo-que-conversa ê¢â¬â qual kit comprar para ter um robêÂ´ com IA que conversa com as pessoas
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -49,7 +49,7 @@ python3 -m unittest test_escolher                # Ran 8 tests ... OK
 | 6 | Guia PT e traduêÂ§êÂµes EN/ES | `guia/index.html`, `guia/en/`, `guia/es/` | ê°Å¸Â§Â  + ê¢Å¡â¢ê¯Â¸Â `ARCKHÉ-traduz` |
 | 7 | Revisor independente | Agent novo pelo runbook `revisor-independente.md` | ê°Å¸Â¤â |
 | 8 | Publicar | `git push` (GitHub Pages pelo Actions) | ê¢Å¡â¢ê¯Â¸Â |
-| 9 | VêÂ­deo explicativo 16:9 e 9:16 no lives6 | `~/projetos/explicavideos/textos/robo-que-conversa/roda.sh` | ê°Å¸Â¤â `claude -p` |
+| 9 | VêÂ­deo explicativo 16:9 e 9:16 no lives6 | `~/projetos/explicavideos/textos/arckhe-robo-que-conversa/roda.sh` | ê°Å¸Â¤â `claude -p` |
 | 10 | VêÂ­deo no guia, portal e Telegram ARCKHÉ.ROBOT | vigia `continua` (fase 2) | ê°Å¸Â¤â |
 
 ---
@@ -58,6 +58,6 @@ ARCKHÉ AI êÂ· https://ARCKHÉ AI
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

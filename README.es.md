@@ -43,7 +43,7 @@ python3 -m unittest test_escolher                # Ran 8 tests ... OK
 | 6 | Guía PT y traducciones EN/ES | `guia/index.html`, `guia/en/`, `guia/es/` | 🧠 + ⚙️ `ARCKHÉ-traduz` |
 | 7 | Revisor independiente | Agent nuevo mediante el runbook `revisor-independente.md` | 🤖 |
 | 8 | Publicar | `git push` (GitHub Pages mediante Actions) | ⚙️ |
-| 9 | Video explicativo 16:9 y 9:16 en lives6 | `~/projetos/explicavideos/textos/robo-que-conversa/roda.sh` | 🤖 `claude -p` |
+| 9 | Video explicativo 16:9 y 9:16 en lives6 | `~/projetos/explicavideos/textos/arckhe-robo-que-conversa/roda.sh` | 🤖 `claude -p` |
 | 10 | Video en la guía, el portal y Telegram ARCKHÉ.ROBOT | vigia `continua` (fase 2) | 🤖 |
 
 ---
