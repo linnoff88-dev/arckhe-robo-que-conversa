@@ -47,4 +47,4 @@ python3 -m unittest test_escolher                # Ran 8 tests ... OK
 | 10 | Vídeo no guia, portal e Telegram ARCKHÉ AI.ROBOT | vigia `continua` (fase 2) | 🤖 |
 
 ---
-ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-robo-que-conversa
+ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-robo-que-conversa/
